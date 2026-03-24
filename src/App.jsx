@@ -13,7 +13,7 @@ export default function App() {
       case "login":
         return <Login setCurrentState={setCurrentState} />;
       case "home":
-        return <Home />;
+        return <Home setCurrentState={setCurrentState} />;
       case "register":
         return <Register setCurrentState={setCurrentState} />;
       case "forgot":
@@ -32,7 +32,7 @@ export default function App() {
           className: "",
           duration: 3000,
           style: {
-            background: "#333",
+            background: "#374151",
             color: "#fff",
             borderRadius: "10px",
           },

@@ -64,7 +64,7 @@ export default function Register({ setCurrentState }) {
   };
 
   return (
-    <div className="flex bg-black justify-center items-center h-screen">
+    <div className="flex bg-gray-900 justify-center items-center h-screen">
       <form
         onSubmit={handleSubmit}
         className="flex sm:min-w-lg flex-col gap-4 bg-gray-800 p-8 rounded-lg"
@@ -78,7 +78,7 @@ export default function Register({ setCurrentState }) {
             onChange={handleChange}
             type="text"
             placeholder="Name"
-            className="w-full p-2 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full p-2 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-orange-400"
           />
           <input
             disabled={isLoading}
@@ -87,7 +87,7 @@ export default function Register({ setCurrentState }) {
             onChange={handleChange}
             type="text"
             placeholder="Surname"
-            className="w-full p-2 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full p-2 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-orange-400"
           />
         </div>
         <input
@@ -97,7 +97,7 @@ export default function Register({ setCurrentState }) {
           onChange={handleChange}
           type="text"
           placeholder="Username"
-          className="p-2 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="p-2 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-orange-400"
         />
         <input
           disabled={isLoading}
@@ -106,22 +106,22 @@ export default function Register({ setCurrentState }) {
           onChange={handleChange}
           type="password"
           placeholder="Password"
-          className="p-2 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="p-2 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-orange-400"
         />
         <button
           disabled={!hasChanged || isLoading}
           type="submit"
-          className="bg-blue-500 disabled:bg-blue-800 disabled:opacity-70 text-white py-2 rounded hover:bg-blue-600 transition duration-300"
+          className="bg-orange-600 disabled:bg-gray-600 hover:cursor-pointer disabled:opacity-70 text-white py-2 rounded hover:bg-orange-700 transition duration-300"
         >
           Register
         </button>
-        <div className="flex items-center justify-end text-white">
+        <div className="flex items-center justify-center text-white">
           <span>
             Already have an account?{" "}
             <button
               type="button"
               onClick={() => setCurrentState("login")}
-              className="text-blue-500 hover:text-blue-700"
+              className="text-orange-500 hover:text-orange-600 font-bold hover:underline hover:cursor-pointer transition duration-300"
             >
               Login
             </button>

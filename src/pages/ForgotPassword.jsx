@@ -43,7 +43,7 @@ const ForgotPassword = ({ setCurrentState }) => {
       });
   };
   return (
-    <div className="flex bg-black justify-center items-center h-screen">
+    <div className="flex bg-gray-900 justify-center items-center h-screen">
       <form
         onSubmit={handleSubmit}
         className="flex sm:min-w-lg flex-col gap-4 bg-gray-800 p-8 rounded-lg"
@@ -55,13 +55,13 @@ const ForgotPassword = ({ setCurrentState }) => {
           value={email}
           onChange={handleChange}
           placeholder="Enter your email"
-          className="p-2 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="p-2 rounded bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-orange-400"
         />
         <button
           type="submit"
           disabled={!hasChanged || isLoading}
-          className={`p-2 rounded bg-blue-500 text-white font-bold ${
-            (!hasChanged || isLoading) && "opacity-50 cursor-not-allowed"
+          className={`p-2 rounded bg-orange-600 text-white font-bold hover:bg-orange-700 ${
+            (!hasChanged || isLoading) && "opacity-50 cursor-not-allowed bg-gray-600"
           }`}
         >
           {isLoading ? "Sending..." : "Send Reset Link"}
